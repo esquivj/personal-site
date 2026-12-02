@@ -1,0 +1,9 @@
+{
+  "setup": "npm ci",
+  "run": {
+    "web": {
+      "command": "npm run dev -- --port $MAINFRAME_PORT --host 127.0.0.1",
+      "default": true
+    }
+  }
+}
